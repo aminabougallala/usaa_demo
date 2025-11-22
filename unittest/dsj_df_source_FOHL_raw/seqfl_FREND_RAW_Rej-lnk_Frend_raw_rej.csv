@@ -1,0 +1,9 @@
+"UFE_COMPANY|string?(30)","UFE_DATE|string?","BUDGET_REF|string?(8)","UFE_DRCR_IND|string?(1)","AMOUNT|string?(15)","ACCOUNT|string?(6)","UFE_RSV_IND|string?(1)","DEPTID|string?(5)","PRODUCT|string?(5)"
+TJX,123149,B,D,"               ",100240,N,D0011,PROD1
+GAP,123149,C,D,"               ",100242,N,D0015,PROD4
+"",113025,B,C,"         950.00",200241,N,D0017,PROD3
+GAP,"      ",A,C,"        2800.50",200242,N,D0019,PROD2
+"",123149,A,D,"        1000.00",100239,N,D0010,PROD2
+"",123149,B,C,"        2500.00",200240,N,D0014,PROD1
+TJX,"      ",C,D,"        1750.00",100244,N,D0018,PROD1
+"",123149,B,D,"               ",100248,N,D0006,PROD2

@@ -1,0 +1,38 @@
+---
+given:
+- path: "seqfl_FOHL_data_file-lnk_xfm.csv"
+  stage: "seqfl_FOHL_data_file"
+  link: "lnk_xfm"
+- path: "seqfl_FOHL_data_file-Lnk_Rej.csv"
+  stage: "seqfl_FOHL_data_file"
+  link: "Lnk_Rej"
+when:
+  job: "dsj_df_source_FOHL_raw"
+  controller: null
+  parameters: {}
+then:
+- path: "ds_Frend_Raw_Gen-lnk_Frend_raw_gen_ds.csv"
+  stage: "ds_Frend_Raw_Gen"
+  link: "lnk_Frend_raw_gen_ds"
+  cluster: null
+  ignore: null
+- path: "Seq_Src_Rej-Lnk_Rej.csv"
+  stage: "Seq_Src_Rej"
+  link: "Lnk_Rej"
+  cluster: null
+  ignore: null
+- path: "ds_Frend_Raw-lnk_Frend_raw_ds.csv"
+  stage: "ds_Frend_Raw"
+  link: "lnk_Frend_raw_ds"
+  cluster: null
+  ignore: null
+- path: "seqfl_FREND_RAW_Rej-lnk_Frend_raw_rej.csv"
+  stage: "seqfl_FREND_RAW_Rej"
+  link: "lnk_Frend_raw_rej"
+  cluster: null
+  ignore: null
+- path: "Seqfl_ctrl_txt-lnk_ctrl_txt.csv"
+  stage: "Seqfl_ctrl_txt"
+  link: "lnk_ctrl_txt"
+  cluster: null
+  ignore: null

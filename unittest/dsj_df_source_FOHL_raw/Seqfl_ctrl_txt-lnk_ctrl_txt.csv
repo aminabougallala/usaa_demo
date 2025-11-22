@@ -1,0 +1,2 @@
+"DataFileName|string","RunControlID|string","FIleType|string","row_count|int32?","debit|decimal?(22,3)","credit|decimal?(22,3)"
+datastage_fixedwidth_input.txt,"",FOHL,22,142752.490,-33528.000
